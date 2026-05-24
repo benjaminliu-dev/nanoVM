@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="nanoVM/nanoVM.vcxproj" Id="42622c12-7755-4877-b2b0-89771ed79581" />
+</Solution>

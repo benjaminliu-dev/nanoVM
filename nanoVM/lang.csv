@@ -1,0 +1,9 @@
+Opcode,Mnemonic,Syntax Example,Description,Byte Breakdown
+0x00,HALT,HALT,Stops program execution.,[0x00]
+0x01,LI (Load Immediate),"LI r1, 0x1234",Loads a 16-bit constant into a register.,[0x01] [reg] [imm_hi] [imm_lo]
+0x02,LW (Load Word),"LW r2, [0x8000]",Loads a 16-bit word from RAM address into a register.,[0x02] [reg] [addr_hi] [addr_lo]
+0x03,SW (Store Word),"SW r2, [0x8000]",Stores a 16-bit register value into RAM address.,[0x03] [reg] [addr_hi] [addr_lo]
+0x04,ADD,"ADD r1, r2",r1 = r1 + r2,[0x04] [reg_dst] [reg_src]
+0x05,SUB,"SUB r1, r2",r1 = r1 - r2,[0x05] [reg_dst] [reg_src]
+0x06,JMP,JMP label,Unconditional jump to a label or address.,[0x06] [addr_hi] [addr_lo]
+0x07,JZ (Jump if Zero),"JZ r1, label",Jump to label or address if register value is 0.,[0x07] [reg] [addr_hi] [addr_lo]

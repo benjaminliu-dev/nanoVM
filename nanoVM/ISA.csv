@@ -1,0 +1,9 @@
+Opcode (Byte 0),Name,Total Bytes,Argument Bytes,Conceptual Behavior
+0x00,HALT,1,None,Stops the virtual machine loop.
+0x01,LOAD_IMM,4,[Reg] [Val_Hi] [Val_Lo],Loads a 16-bit constant into a register.
+0x02,LOAD_RAM,4,[Reg] [Addr_Hi] [Addr_Lo],Reads a 16-bit value from RAM into a register.
+0x03,STORE_RAM,4,[Reg] [Addr_Hi] [Addr_Lo],Writes a 16-bit register value out to RAM.
+0x04,ADD,3,[Reg_Dst] [Reg_Src],r[Reg_Dst] = r[Reg_Dst] + r[Reg_Src]
+0x05,SUB,3,[Reg_Dst] [Reg_Src],r[Reg_Dst] = r[Reg_Dst] - r[Reg_Src]
+0x06,JUMP,3,[Addr_Hi] [Addr_Lo],Sets pc unconditionally to the target address.
+0x07,JZ (Jump Zero),4,[Reg] [Addr_Hi] [Addr_Lo],Jumps to the address only if r[Reg] == 0.
